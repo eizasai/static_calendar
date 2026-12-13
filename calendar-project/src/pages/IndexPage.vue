@@ -79,13 +79,18 @@
     const rows = csvData.split("\n").slice(1);
     const calendar = calendarRef.value.getApi();
     rows.forEach((row) => {
-      const [date, start, end, title, description, group, location] = row.split(",");
-      const [year, month, day] = date.split('/');
-      const formattedDate = `${year}-${month.padStart(2, '0')}-${day.padStart(2, '0')}`;
+      const [start, end, title, description, group, location] = row.split(",");
+      const [startdate, starttime, startampm] = start.split(" ")
+      const [startmonth, startday, startyear] = startdate.split('/');
+      const formattedStart = `${startyear}-${startmonth.padStart(2, '0')}-${startday.padStart(2, '0')}T${convertTime(starttime + ' ' + startampm)}`;
+      const [enddate, endtime, endampm] = end.split(" ")
+      const [endmonth, endday, endyear] = enddate.split('/');
+      const formattedEnd = `${endyear}-${endmonth.padStart(2, '0')}-${endday.padStart(2, '0')}T${convertTime(endtime + ' ' + endampm)}`;
+      console.log(formattedStart, formattedEnd)
       calendar.addEvent({
         title: title,
-        start: `${formattedDate}T${convertTime(start)}`,
-        end: `${formattedDate}T${convertTime(end)}`,
+        start: `${formattedStart}`,
+        end: `${formattedEnd}`,
         extendedProps: {
           description: description,
           group: group,
