@@ -2,7 +2,7 @@
 Calendar Application using CSV to update Full Calendar interface in Quasar
 
 # CSV format example
-Start,End,Title,Description,Group,Location
+Start,End,Title,Description,Group,Location\n
 12/1/2026 3:00 AM,1/1/2027 3:00 PM,Meeting,Discussion Meeting,District,My Home
 
 setup

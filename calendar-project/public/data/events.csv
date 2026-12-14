@@ -1,2 +1,92 @@
 Start,End,Title,Description,Group,Location
-12/1/2026 3:00 AM,1/1/2027 3:00 PM,Meeting,Discussion Meeting,District,My Home
+1/3/2027 11:00 AM,1/3/2027 3:00 PM,Meeting,Project planning and status review,Operations,Main Office
+1/6/2027 3:00 PM,1/6/2027 9:00 PM,Training,Quarterly skills and safety training,District,Community Center
+1/8/2027 10:00 AM,1/9/2027 10:00 AM,Conference,Regional leadership conference,Outreach,Community Center
+1/14/2027 8:30 AM,1/14/2027 8:30 PM,Workshop,Hands-on collaboration workshop,Operations,Regional Office
+1/17/2027 7:30 AM,1/17/2027 1:30 PM,Maintenance,Scheduled system maintenance,Training,City Hall
+1/20/2027 4:00 PM,1/24/2027 4:00 PM,Retreat,Team strategy and planning retreat,Operations,Training Center
+1/24/2027 11:00 AM,1/27/2027 11:00 AM,Seminar,Industry trends and best practices,Community,West Campus
+1/28/2027 9:00 AM,1/29/2027 3:00 PM,Volunteer Day,Community service and outreach,Facilities,Main Office
+2/3/2027 7:30 AM,2/3/2027 10:30 AM,Planning Session,Review goals and upcoming priorities,Facilities,East Campus
+2/8/2027 1:00 PM,2/8/2027 7:00 PM,Site Visit,Visit to the regional facility,IT,My Home
+2/12/2027 2:00 PM,2/12/2027 4:00 PM,Review,Performance and progress review,Leadership,Online
+2/16/2027 10:00 AM,2/17/2027 10:00 AM,Open House,Demonstration and community open house,Community,City Hall
+2/20/2027 8:00 AM,2/20/2027 12:00 PM,Fundraiser,Annual community fundraising event,Outreach,West Campus
+2/24/2027 3:30 PM,2/27/2027 3:30 PM,Orientation,New member orientation and introduction,District,Training Center
+3/1/2027 9:00 AM,3/1/2027 11:00 AM,Summit,Annual district leadership summit,Leadership,Main Office
+3/5/2027 7:00 AM,3/6/2027 7:00 PM,Celebration,Team appreciation and recognition event,Operations,Community Center
+3/9/2027 12:00 PM,3/9/2027 6:00 PM,Audit,Records and process compliance audit,IT,Regional Office
+3/13/2027 8:30 AM,3/13/2027 12:30 PM,Planning Meeting,Budget and resource planning,Facilities,East Campus
+3/17/2027 4:00 PM,3/20/2027 4:00 PM,Service Project,Local improvement and service project,Community,My Home
+3/22/2027 10:30 AM,3/22/2027 11:30 AM,Board Meeting,Monthly board updates and decisions,Leadership,Online
+3/26/2027 1:00 PM,3/26/2027 7:00 PM,Meeting,Project planning and status review,Training,City Hall
+3/30/2027 9:00 AM,3/31/2027 9:00 PM,Training,Quarterly skills and safety training,Operations,West Campus
+4/2/2027 11:00 AM,4/5/2027 11:00 AM,Conference,Regional leadership conference,Outreach,Main Office
+4/7/2027 8:00 AM,4/7/2027 12:00 PM,Workshop,Hands-on collaboration workshop,IT,Training Center
+4/11/2027 3:00 PM,4/11/2027 9:00 PM,Maintenance,Scheduled system maintenance,Facilities,Regional Office
+4/15/2027 7:30 AM,4/18/2027 7:30 AM,Retreat,Team strategy and planning retreat,Leadership,Community Center
+4/20/2027 10:00 AM,4/20/2027 4:00 PM,Seminar,Industry trends and best practices,District,City Hall
+4/25/2027 1:30 PM,4/26/2027 1:30 PM,Volunteer Day,Community service and outreach,Community,West Campus
+4/29/2027 9:00 AM,4/29/2027 11:00 AM,Planning Session,Review goals and upcoming priorities,Operations,Online
+5/3/2027 2:00 PM,5/3/2027 8:00 PM,Site Visit,Visit to the regional facility,Outreach,My Home
+5/7/2027 8:30 AM,5/7/2027 12:30 PM,Review,Performance and progress review,IT,Main Office
+5/11/2027 11:00 AM,5/14/2027 11:00 AM,Open House,Demonstration and community open house,Facilities,Training Center
+5/16/2027 7:00 AM,5/16/2027 3:00 PM,Fundraiser,Annual community fundraising event,Leadership,Community Center
+5/20/2027 4:30 PM,5/22/2027 4:30 PM,Orientation,New member orientation and introduction,Training,Regional Office
+5/24/2027 9:00 AM,5/24/2027 1:00 PM,Summit,Annual district leadership summit,District,City Hall
+5/28/2027 10:00 AM,5/31/2027 10:00 AM,Celebration,Team appreciation and recognition event,Community,East Campus
+6/1/2027 1:00 PM,6/1/2027 7:00 PM,Audit,Records and process compliance audit,Operations,My Home
+6/5/2027 8:00 AM,6/5/2027 12:00 PM,Planning Meeting,Budget and resource planning,Outreach,Online
+6/9/2027 3:00 PM,6/12/2027 3:00 PM,Service Project,Local improvement and service project,Facilities,West Campus
+6/14/2027 9:30 AM,6/14/2027 11:30 AM,Board Meeting,Monthly board updates and decisions,IT,Main Office
+6/18/2027 12:00 PM,6/18/2027 6:00 PM,Meeting,Project planning and status review,Leadership,Training Center
+6/22/2027 7:30 AM,6/23/2027 7:30 PM,Training,Quarterly skills and safety training,District,Community Center
+6/26/2027 10:00 AM,6/29/2027 10:00 AM,Conference,Regional leadership conference,Operations,Regional Office
+6/30/2027 2:00 PM,6/30/2027 6:00 PM,Workshop,Hands-on collaboration workshop,Community,City Hall
+7/3/2027 8:00 AM,7/3/2027 2:00 PM,Maintenance,Scheduled system maintenance,IT,East Campus
+7/7/2027 11:00 AM,7/10/2027 11:00 AM,Retreat,Team strategy and planning retreat,Outreach,Main Office
+7/11/2027 1:00 PM,7/11/2027 7:00 PM,Seminar,Industry trends and best practices,Facilities,Online
+7/15/2027 9:00 AM,7/16/2027 9:00 AM,Volunteer Day,Community service and outreach,Leadership,West Campus
+7/19/2027 3:30 PM,7/19/2027 7:30 PM,Planning Session,Review goals and upcoming priorities,Training,Training Center
+7/23/2027 7:00 AM,7/26/2027 7:00 AM,Site Visit,Visit to the regional facility,District,Regional Office
+7/28/2027 10:30 AM,7/28/2027 4:30 PM,Review,Performance and progress review,Operations,My Home
+8/1/2027 2:00 PM,8/1/2027 8:00 PM,Open House,Demonstration and community open house,Community,City Hall
+8/5/2027 8:00 AM,8/8/2027 8:00 AM,Fundraiser,Annual community fundraising event,Outreach,Community Center
+8/9/2027 12:00 PM,8/9/2027 4:00 PM,Orientation,New member orientation and introduction,IT,Main Office
+8/13/2027 9:00 AM,8/13/2027 3:00 PM,Summit,Annual district leadership summit,Leadership,East Campus
+8/17/2027 4:00 PM,8/20/2027 4:00 PM,Celebration,Team appreciation and recognition event,Facilities,Online
+8/22/2027 7:30 AM,8/22/2027 1:30 PM,Audit,Records and process compliance audit,District,Regional Office
+8/26/2027 10:00 AM,8/27/2027 10:00 AM,Planning Meeting,Budget and resource planning,Training,West Campus
+8/30/2027 1:00 PM,8/30/2027 5:00 PM,Service Project,Local improvement and service project,Community,My Home
+9/3/2027 11:00 AM,9/6/2027 11:00 AM,Board Meeting,Monthly board updates and decisions,Operations,City Hall
+9/7/2027 8:30 AM,9/7/2027 2:30 PM,Meeting,Project planning and status review,Leadership,Training Center
+9/11/2027 3:00 PM,9/12/2027 3:00 PM,Training,Quarterly skills and safety training,Outreach,Online
+9/15/2027 9:00 AM,9/18/2027 9:00 AM,Conference,Regional leadership conference,Facilities,Main Office
+9/19/2027 7:00 AM,9/19/2027 11:00 AM,Workshop,Hands-on collaboration workshop,IT,East Campus
+9/23/2027 12:30 PM,9/23/2027 6:30 PM,Maintenance,Scheduled system maintenance,District,Community Center
+9/27/2027 10:00 AM,9/30/2027 10:00 AM,Retreat,Team strategy and planning retreat,Community,Regional Office
+10/2/2027 2:00 PM,10/2/2027 6:00 PM,Seminar,Industry trends and best practices,Operations,West Campus
+10/6/2027 8:00 AM,10/7/2027 8:00 AM,Volunteer Day,Community service and outreach,Leadership,My Home
+10/10/2027 1:00 PM,10/10/2027 7:00 PM,Planning Session,Review goals and upcoming priorities,Training,City Hall
+10/14/2027 9:30 AM,10/17/2027 9:30 AM,Site Visit,Visit to the regional facility,Outreach,Main Office
+10/18/2027 11:00 AM,10/18/2027 3:00 PM,Review,Performance and progress review,IT,Online
+10/22/2027 4:00 PM,10/22/2027 10:00 PM,Open House,Demonstration and community open house,Facilities,Training Center
+10/26/2027 7:30 AM,10/29/2027 7:30 AM,Fundraiser,Annual community fundraising event,Community,Community Center
+10/30/2027 10:00 AM,10/30/2027 2:00 PM,Orientation,New member orientation and introduction,District,East Campus
+11/3/2027 1:00 PM,11/3/2027 7:00 PM,Summit,Annual district leadership summit,Leadership,Regional Office
+11/7/2027 8:00 AM,11/10/2027 8:00 AM,Celebration,Team appreciation and recognition event,Operations,Main Office
+11/11/2027 3:00 PM,11/11/2027 7:00 PM,Audit,Records and process compliance audit,IT,My Home
+11/15/2027 9:00 AM,11/16/2027 9:00 AM,Planning Meeting,Budget and resource planning,Outreach,West Campus
+11/19/2027 12:00 PM,11/19/2027 6:00 PM,Service Project,Local improvement and service project,Facilities,City Hall
+11/23/2027 7:00 AM,11/26/2027 7:00 AM,Board Meeting,Monthly board updates and decisions,Training,Online
+11/27/2027 10:30 AM,11/27/2027 2:30 PM,Meeting,Project planning and status review,Community,Training Center
+12/1/2027 2:00 PM,12/1/2027 8:00 PM,Training,Quarterly skills and safety training,District,Regional Office
+12/5/2027 9:00 AM,12/8/2027 9:00 AM,Conference,Regional leadership conference,Operations,Community Center
+12/9/2027 11:00 AM,12/9/2027 3:00 PM,Workshop,Hands-on collaboration workshop,IT,Main Office
+12/13/2027 4:00 PM,12/13/2027 10:00 PM,Maintenance,Scheduled system maintenance,Facilities,East Campus
+12/16/2027 8:30 AM,12/19/2027 8:30 AM,Retreat,Team strategy and planning retreat,Leadership,Online
+12/20/2027 8:00 AM,12/20/2027 11:00 AM,Celebration,Team appreciation and recognition event,Training,Training Center
+12/22/2027 9:00 AM,12/22/2027 3:00 PM,Audit,Records and process compliance audit,District,City Hall
+12/23/2027 9:00 AM,12/23/2027 10:00 AM,Planning Meeting,Budget and resource planning,Facilities,Conference Room A
+12/24/2027 11:00 AM,12/24/2027 1:00 PM,Service Project,Local improvement and service project,Training,Main Office
+12/30/2027 11:30 AM,12/30/2027 11:30 PM,Board Meeting,Monthly board updates and decisions,Community,My Home
