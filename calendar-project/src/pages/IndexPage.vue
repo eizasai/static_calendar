@@ -86,7 +86,6 @@
       const [enddate, endtime, endampm] = end.split(" ")
       const [endmonth, endday, endyear] = enddate.split('/');
       const formattedEnd = `${endyear}-${endmonth.padStart(2, '0')}-${endday.padStart(2, '0')}T${convertTime(endtime + ' ' + endampm)}`;
-      console.log(formattedStart, formattedEnd)
       calendar.addEvent({
         title: title,
         start: `${formattedStart}`,
