@@ -25,3 +25,18 @@ npm init quasar
 npm install --save @fullcalendar/vue3 temporal-polyfill
 
 quasar dev
+
+## Third-Party Dependencies
+
+This project uses the following open-source libraries:
+
+| Dependency | Purpose | License |
+|---|---|---|
+| [Vue.js](https://vuejs.org/) | Frontend framework | MIT |
+| [Quasar](https://quasar.dev/) | UI framework | MIT |
+| [FullCalendar](https://fullcalendar.io/) | Calendar and event management | MIT |
+| [FullCalendar Vue 3](https://fullcalendar.io/docs/vue) | Vue 3 integration | MIT |
+
+All third-party libraries retain their respective copyrights and licenses.
+
+Please refer to each dependency's official repository for its complete licensing information.
